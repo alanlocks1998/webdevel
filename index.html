@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alan Locks - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f4f7;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #283e51, #485563);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+    }
+    header p {
+      font-size: 18px;
+      margin-top: 5px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .info, .about, .portfolio {
+      background: white;
+      padding: 30px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .info h2, .about h2, .portfolio h2 {
+      margin-top: 0;
+      color: #283e51;
+    }
+    .info ul {
+      list-style: none;
+      padding: 0;
+    }
+    .info ul li {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+    .portfolio-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .portfolio-item {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      background: #fafafa;
+    }
+    .portfolio-item img {
+      width: 100%;
+      display: block;
+    }
+    .portfolio-item p {
+      padding: 15px;
+      margin: 0;
+    }
+    footer {
+      background: #283e51;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Alan Locks</h1>
+  <p>Web Developer • Omaha, NE</p>
+</header>
+
+<div class="container">
+
+  <section class="info">
+    <h2>Contact Information</h2>
+    <ul>
+      <li><b>Email:</b> alanlocks1998@outlook.com</li>
+      <li><b>Phone:</b> 712-435-9012</li>
+      <li><b>Address:</b> 3214 N 26TH AVE, Omaha, NE, 68111</li>
+    </ul>
+  </section>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! My name is Alan Locks. I am a passionate web developer with experience in 
+      front-end and back-end technologies. I enjoy creating clean, modern, and responsive 
+      websites that focus on user experience. Over the years, I have worked on a variety 
+      of projects — from small business websites to more complex applications.
+    </p>
+    <p>
+      My skills include HTML5, CSS3, JavaScript, React, Node.js, and database management. 
+      I am constantly learning new tools and frameworks to keep up with the latest industry 
+      trends. When I'm not coding, I love exploring design inspiration, reading tech blogs, 
+      and collaborating with other developers on open-source projects.
+    </p>
+  </section>
+
+  <section class="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-items">
+      <div class="portfolio-item">
+        <img src="https://source.unsplash.com/600x400/?website,design" alt="Project 1">
+        <p>Modern Business Website – built with React and Tailwind CSS for a local startup.</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://source.unsplash.com/600x400/?laptop,code" alt="Project 2">
+        <p>E-commerce Platform – custom backend with Node.js and MongoDB integration.</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://source.unsplash.com/600x400/?app,ui" alt="Project 3">
+        <p>Mobile App Landing Page – responsive design with smooth animations.</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://source.unsplash.com/600x400/?technology,office" alt="Project 4">
+        <p>Portfolio Website – elegant showcase of projects and achievements.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2025 Alan Locks | Web Development Portfolio</p>
+</footer>
+
+</body>
+</html>
